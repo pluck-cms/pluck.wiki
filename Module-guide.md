@@ -9,7 +9,7 @@ Start by creating a new folder in **data/modules**. This will also be the prefix
 Now, create a PHP file in the module folder, with the same name as the module folder. If your folder is //test//, your file will be //test.php//.
 You should now have an empty file here: **data/modules/test/test.php**
 
-### PREFIX_info()
+#### PREFIX_info()
 
 The first function needed for every module, is an info function. It looks like this:
 <code php>function PREFIX_info() {
@@ -33,7 +33,7 @@ Two things you should note:
 
 The module now shows up in //options -> manage modules//, but it's not "hooking" anything yet.
 
-### The first hook
+#### The first hook
 Developers can run hooks anywhere they want in pluck. In the core, in themes and even in modules. That will be explained later, because right now, we are focusing on how to add something to an existing hook.
 
 This tutorial will show how to add some CSS in the admin panel, so the font color becomes <hi #ff00ff>pink</hi> or any other color you like.
@@ -130,7 +130,7 @@ function test_page_site_second-page() {
 
 In the website area, module pages can only be displayed with a site page specified. Not just any site page will work, but only site pages in which the module has been included by the user. Now we can access the module pages on the website with the URLs **index.php?file=some-page&module=test&page=first-page** and **index.php?file=some-page&module=test&page=second-page**.
 
-### Paramaters passed to PREFIX_theme_main()
+#### Paramaters passed to PREFIX_theme_main()
 In some cases, parameters will be passed to the **PREFIX_theme_main()** function. This concerns the following two parameters (also in this specific order):
 
   - **theme area** - the theme area in which the module has been included. This parameter is only set when the module has been included site-wide in a specific theme area (these theme areas are set in the theme, see the [[dev:theming:guide_4.7|theming guide]] for more info). If the module is included in a page, this parameter is set to //null//.
@@ -150,7 +150,7 @@ If you want, you can use these parameters in your module. You need to call these
 		echo 'The specified category for this module is '.$category;
 }</code>
 
-### Using categories in your module
+##### Using categories in your module
 Pluck offers you the possibility to specify categories for your module. When including a module in a page, users will be able to choose from the categories you provided them with, but they can also choose to specify no category and include your module as a whole. In the above example, you can see how you can call the category parameter provided by the user. But you also need to let pluck know which categories are available for your module, so that pluck can show them to the user.
 
 Specifying categories is fairly simple, and is done in the info function of your module. We just put all the categories in an array, like this:
@@ -171,7 +171,7 @@ Specifying categories is fairly simple, and is done in the info function of your
 
 Now, users will be able to choose the categories "category-1" and "category-2" for your module.
 
-#### Changing system parameters with filter hooks
+### Changing system parameters with filter hooks
 Some of the hooks not only allow you to insert your own code in different places, but also allow you to change pluck system parameters. We can, for example, decide to use our module to change the theme that is being used by pluck. Take a look at this code, in **data/modules/PREFIX/PREFIX.php** (in our case **data/modules/test/test.php**):
 
 <code php>
