@@ -16,4 +16,4 @@ Well, you can ask the administrator of your server to install the CURL-library o
 
 **My site contains a link: "powered by pluck". How can I buy a license to remove this link?**
 **A:** A license? Not needed! Pluck, licensed under the GPL, is completely //open source//! This means that anyone may make whatever changes to the source code, and afterwards may also redistribute it, all for free. Commercial redistribution is also allowed.
-Note thought, that the GPL clearly states that copyright notices may not be removed.\\
+Note though, that the GPL clearly states that copyright notices may not be removed.\\
