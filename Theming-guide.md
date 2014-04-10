@@ -37,6 +37,7 @@ This is the most important part. Here, you will specify the (X)HTML-code for you
 In this file, you can just put plain (X)HTML, no problem. However, you'll have to add some PHP-functions to include page-content, page-title and so on. Let's look at the PHP-functions we need to include.
 
 **theme_meta()**
+
 <code php>
 <?php theme_meta(); ?>
 </code>
