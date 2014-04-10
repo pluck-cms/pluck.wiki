@@ -1,12 +1,7 @@
 **This page will guide you through the process of making your own pluck-theme. You have to know your way around (X)HTML, and CSS. Knowledge of PHP is not required.**
 
-======Converting pluck 4.6 themes======
-The theming system in pluck 4.7 is slightly different from the older system in pluck 4.6. Converting a pluck 4.6 theme for use with 4.7 is very easy, and requires only a few minutes of work. You will have to adjust the following two functions:
-  * //Rename// all theme_module() functions into **theme_area()**
-  * The //theme_menu()// function has changed. Scroll down this page to find the new specification of this function.
-
 ======Directory structure======
-Each theme has its own directory in //data/themes//. Your can make your theme in //data/themes/blue//, for example.
+Each theme has its own directory in _data/themes_. Your can make your theme in //data/themes/blue//, for example.
 
 There are at least 3 files needed in a theme-directory:
 
