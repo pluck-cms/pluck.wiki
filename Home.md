@@ -1,1 +1,6 @@
-Welcome to the pluck wiki!
+Welcome to the pluck cms documentation
+
+**User docs**
+* [[Frequently Asked Questions|Frequently-Asked-Questions]]
+
+**Developer docs**
