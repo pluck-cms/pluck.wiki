@@ -40,7 +40,7 @@ Developers can run hooks anywhere they want in pluck. In the core, in themes and
 
 This tutorial will show how to add some CSS in the admin panel, so the font color becomes <hi #ff00ff>pink</hi> or any other color you like.
 
-There is a hook called **admin_header_main** between <head> and </head>. Sounds like the perfect place to inject some CSS.
+There is a hook called **admin_header_main** between ```<head>``` and ```</head>```. Sounds like the perfect place to inject some CSS.
 Add the following code to your PHP file:
 ```
 function PREFIX_admin_header_main() {
@@ -48,7 +48,7 @@ function PREFIX_admin_header_main() {
 }
 ```
 
-And that's it! You don't have to do anything more. This is how every hook works. Just create a function starting with **PREFIX_**, and then the hook name (in this case it was _admin_header_main_). For a list of all available hooks, see the [[dev:hooks|hooks page]].
+And that's it! You don't have to do anything more. This is how every hook works. Just create a function starting with **PREFIX_**, and then the hook name (in this case it was _admin_header_main_). For a list of all available hooks, see the [[list of hooks]].
 
 ### Adding pages to the admin center
 Now that we have explained the basic idea behind hooks, let's move on. Now we want to add some pages to the admin center. For this, we need to create a new file, called **data/modules/PREFIX/PREFIX.admin.php**. So in the case of our module named _test_, the file will be **data/modules/test/test.admin.php**.
@@ -197,7 +197,7 @@ function PREFIX_admin_header_main() {
 }
 ```
 
-And that's it! You don't have to do anything more. This is how every hook works. Just create a function starting with **PREFIX_**, and then the hook name (in this case it was _admin_header_main_). For a list of all available hooks, see the [[dev:hooks|hooks page]].
+And that's it! You don't have to do anything more. This is how every hook works. Just create a function starting with **PREFIX_**, and then the hook name (in this case it was _admin_header_main_). For a list of all available hooks, see the [[list of hooks]].
 
 ### Adding pages to the admin center
 Now that we have explained the basic idea behind hooks, let's move on. Now we want to add some pages to the admin center. For this, we need to create a new file, called **data/modules/PREFIX/PREFIX.admin.php**. So in the case of our module named _test_, the file will be **data/modules/test/test.admin.php**.
@@ -296,7 +296,7 @@ In the website area, module pages can only be displayed with a site page specifi
 #### Paramaters passed to PREFIX_theme_main()
 In some cases, parameters will be passed to the **PREFIX_theme_main()** function. This concerns the following two parameters (also in this specific order):
 
-  - **theme area** - the theme area in which the module has been included. This parameter is only set when the module has been included site-wide in a specific theme area (these theme areas are set in the theme, see the [[dev:theming:guide_4.7|theming guide]] for more info). If the module is included in a page, this parameter is set to _null_.
+  - **theme area** - the theme area in which the module has been included. This parameter is only set when the module has been included site-wide in a specific theme area (these theme areas are set in the theme, see the [[theming guide]] for more info). If the module is included in a page, this parameter is set to _null_.
   - **category** - the category that should be displayed for the module. This parameter is only set when you have configured your module to use categories, and the user has specified a category for your module. Otherwise, the parameter is set to _null_. For more information on how to use categories in your module, see below.
 
 If you want, you can use these parameters in your module. You need to call these parameters in the specific order that is mentioned above. An example of what this could look like:
