@@ -6,7 +6,7 @@ Pluck uses the CURL-library from PHP to check for updates from the pluck server.
 
 **Ok. What can I do about it?**
 
-Well, you can ask the administrator of your server to install the CURL-library on your server. The other thing you could do is check for updates manually by checking the main website. Or subscribe to the [[mailing list|http:_www.pluck-cms.org/cgi-bin/dada/mail.cgi/list/announce]] to stay up-to-date.
+Well, you can ask the administrator of your server to install the CURL-library on your server. The other thing you could do is check for updates manually by checking the main website. Or subscribe to the [[mailing list|http://www.pluck-cms.org/cgi-bin/dada/mail.cgi/list/announce]] to stay up-to-date.
 
 **When I manually insert some (X)HTML-elements in a page, they are not saved. Why's that?**
 
