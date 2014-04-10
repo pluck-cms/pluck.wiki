@@ -1,25 +1,25 @@
 **This page will help you setup pluck in no time. This page currently is suitable for the 4.7.x series of pluck, however it may work for older releases too.**
 
 ### Download pluck
-First, you have to download pluck. Please take a look at [[the download page|http://www.pluck-cms.org/download.php]] for the latest version.
+First, you have to download pluck. Please take a look at [[the download page|http:_www.pluck-cms.org/download.php]] for the latest version.
 Save it somewhere on your harddrive, and unpack it. This can be done with gzip, installed by default with most Linux-distributions. If you run Windows, you can try [[TUGZip|http://www.tugzip.com/]] or [[7-Zip|http://www.7zip.org/]].
 
 ### Upload
-After you unpacked the archive, you have to upload all the files to your webspace. In most cases, you can upload everything to the directory //public_html//.
+After you unpacked the archive, you have to upload all the files to your webspace. In most cases, you can upload everything to the directory _public_html_.
 
-<note tip>Please note that the name of the //public_html// directory can vary depending on your server configuration. Other common names are //htdocs// and //www//.</note>
+<note tip>Please note that the name of the _public_html_ directory can vary depending on your server configuration. Other common names are _htdocs_ and _www_.</note>
 
 ### Run the installer
-Pluck ships with a nice //installer//, which will help you setup pluck. Browse to your website with your favorite browser, and go to the page //requirements.php//. So if your domain is something like //site.com//, you will have to browse to //site.com/requirements.php//.
+Pluck ships with a nice _installer_, which will help you setup pluck. Browse to your website with your favorite browser, and go to the page _requirements.php_. So if your domain is something like _site.com_, you will have to browse to _site.com/requirements.php_.
 
 You will see a page that tells you whether your server meets all the requirements. Please make sure all the requirements are met, and then continue with the installation.
 
 ### Chmod the files
 Because pluck has to save all its information in files (no database is needed), you will have to give pluck permission to edit files, and make new ones. This process is called **chmodding**.
 
-The installer tells you to chmod some files and directories 777. This can often be done from within your FTP-application. You can check if all files and dirs are writable by clicking on //Refresh//, at the bottom of the page. If you don't know how to chmod, take a look at [[http://www.stadtaus.com/en/tutorials/chmod-ftp-file-permissions.php|this page]].
+The installer tells you to chmod some files and directories 777. This can often be done from within your FTP-application. You can check if all files and dirs are writable by clicking on _Refresh_, at the bottom of the page. If you don't know how to chmod, take a look at [[this page|http://www.stadtaus.com/en/tutorials/chmod-ftp-file-permissions.php]].
 
-If you're sure every file and directory noticed is writable, click on //Proceed//.
+If you're sure every file and directory noticed is writable, click on _Proceed_.
 
 ### General information
 Then, you have to enter some general information:
@@ -31,14 +31,14 @@ Then, you have to enter some general information:
 ### Choose the title of your site
 The installer will then ask you to choose a title for your website. This title will be displayed on every page, and it is very important you choose a title which is clear and recognizable.
 
-Click on //Proceed// after you filled in your title.
+Click on _Proceed_ after you filled in your title.
 
 ### Make your homepage
-To finalize the installation, you will have to make a homepage. First you can enter the title of this page (something like //home// is a good idea). After that you can edit the contents of the homepage.
+To finalize the installation, you will have to make a homepage. First you can enter the title of this page (something like _home_ is a good idea). After that you can edit the contents of the homepage.
 
-When you are done, click //Proceed//.
+When you are done, click _Proceed_.
 
 ### Done
-Congratulations! You've just installed pluck. The installer will give you two links: one to your //website//, and another link to the //administration center//, where you can manage your website.
+Congratulations! You've just installed pluck. The installer will give you two links: one to your _website_, and another link to the _administration center_, where you can manage your website.
 
 **Have fun with pluck!**
