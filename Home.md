@@ -4,3 +4,6 @@ Welcome to the pluck cms documentation
 * [[Frequently Asked Questions|Frequently-Asked-Questions]]
 
 **Developer docs**
+* [[Module guide]]
+* [[List of constants]]
+* [[List of hooks]]
