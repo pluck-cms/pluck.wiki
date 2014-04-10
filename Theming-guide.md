@@ -1,7 +1,7 @@
 **This page will guide you through the process of making your own pluck-theme. You have to know your way around (X)HTML, and CSS. Knowledge of PHP is not required.**
 
 ### Directory structure
-Each theme has its own directory in _data/themes_. Your can make your theme in //data/themes/blue//, for example.
+Each theme has its own directory in _data/themes_. Your can make your theme in _data/themes/blue_, for example.
 
 There are at least 3 files needed in a theme-directory:
 
@@ -15,7 +15,7 @@ The following file is optional:
   * **style-rtl.css** - the CSS-layout file of your theme, for RTL (right-to-left) languages, such as Hebrew. If you want your theme to support these languages, you can include this file. If this file is not included with your theme, pluck will try to convert your style.css itself.
 
 ### style.css
-This isn't very difficult: every theme needs a CSS-file. It's important that the name of the file is //style.css//, because the file will be included in the (X)HTML-code automatically. It's not necessary to include the file yourself.
+This isn't very difficult: every theme needs a CSS-file. It's important that the name of the file is _style.css_, because the file will be included in the (X)HTML-code automatically. It's not necessary to include the file yourself.
 
 Pluck uses a few style-objects to theme some objects. You can use the following objects in your css-file if you wish to enhance your theme further:
   * **.album** : for the divs in which the various albums or the images in the album module are shown
@@ -38,9 +38,9 @@ In this file, you can just put plain (X)HTML, no problem. However, you'll have t
 
 **theme_meta()**
 
-<code php>
+```
 <?php theme_meta(); ?>
-</code>
+```
 
 This one, you can just put between your html head-tags. It will input the following things:
   * **Title-tag** (so, you don't need to do that yourself)
@@ -49,31 +49,31 @@ This one, you can just put between your html head-tags. It will input the follow
   * //If needed//, some things that a **module** wants to include
 
 Pluck also provides you with the option to automatically include a CSS Reset file. To do this, use the function like this:
-<code php>
+```
 <?php theme_meta(true); ?>
-</code>
+```
 
 **theme_sitetitle()**
 
-<code php>
+```
 <?php theme_sitetitle(); ?>
-</code>
+```
 
 You can put this anywhere in your theme. It displays the title of the website.
 
 **theme_pagetitle()**
 
-<code php>
+```
 <?php theme_pagetitle(); ?>
-</code>
+```
 
 You can put this anywhere in your theme. It displays the title of the currently viewed page.
 
 **theme_menu()**
 
-<code php>
+```
 <?php theme_menu($block, $inline, $active_id = null, $level = 0, $only_subpages = false); ?>
-</code>
+```
 
 This one is important. It will display the menu-items.
 
@@ -85,45 +85,45 @@ This is what the variables do:
   * **$only_subpages** - If set to true, will display only subpages of the current top page (for example for use in a sidebar). Defaults to false.
 
 Let's give an example. If we use the following code:
-<code php>
+```
 <?php theme_menu('ul', 'li', 'active', 0); ?>
-</code>
+```
 The following HTML-code could be generated:
-<code html>
+```
 <ul>
   <li id="active"><a href="?file=home">Home</a></li>
   <li><a href="?file=about">About</a></li>
   <li><a href="?file=contact">Contact</a></li>
 </ul>
-</code>
+```
 
 **theme_content()**
 
-<code php>
+```
 <?php theme_content(); ?>
-</code>
+```
 
 You can put this anywhere in your theme. It displays the content of the currently viewed page.
 
 **theme_area()**
 
-<code php>
+```
 <?php theme_area('nameofarea'); ?>
-</code>
+```
 
 One reason why pluck is so flexible, is that it features //modules//. These modules can be added to some different areas in the website. With this PHP-function, you can define where modules can be added to your theme. That way, a user can add a module to all pages on his website at once.
 
 For example, if you have a //sidebar// in your theme, it's possible that some user wants to include an advertisement at that spot on all pages, with an advertisement-module. He can only do this if you define that it's possible to add a module there, with the following code:
-<code php>
+```
 <?php theme_area('sidebar'); ?>
-</code>
+```
 You see, that you can change //nameofarea// in a short name that describes the place best.
 
 ### Example
 Take a look at the example below if you don't fully understand the module-part yet. It will be more clear then. We will take a look at an existing theme, and we'll show how we port it to a pluck theme.
 
 This is the (X)HTML-code we have to port:
-<code html>
+```
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
@@ -151,12 +151,12 @@ This is the (X)HTML-code we have to port:
 </div>
 </body>
 </html>
-</code>
+```
 
 Now, we'll port the code by stripping the tags from the _head_, and add the **theme_head();** function there. We also change the site title, page title and page content with functions. Then, we add the **theme_menu();** function, using the code of the menu-items. Then we see a nice place for modules: the _sidebar_. So there we put a **theme_area();**. We also put a module-space with the name _main_ just after the content, and one in the _footer_ with the name **footer**.
 
 This is the resulting code:
-<code>
+```
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
@@ -184,7 +184,7 @@ This is the resulting code:
 </div>
 </body>
 </html>
-</code>
+```
 
 ### info.php
 In this php-file you specify some important information about your theme. The following two variables need to be included:
@@ -192,7 +192,7 @@ In this php-file you specify some important information about your theme. The fo
   * **$themename** - the name of your theme, this can include capital letters and spaces, for example _Nice Blue Theme_
   * **$module_space[]** - PHP-array to define where modules can be added to the website. All the _theme_area()_ functions you used in _theme.php_, you'll have to put here too. So if we use the above example, the code should be:
 
-<code php>
+```
 <?php
 $themedir = 'blue';
 $themename = 'Nice Blue Theme';
@@ -200,4 +200,4 @@ $module_space[0] = 'main';
 $module_space[1] = 'footer';
 $module_space[2] = 'sidebar';
 ?>
-</code>
+```
