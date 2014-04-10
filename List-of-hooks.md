@@ -22,9 +22,9 @@ admin_module_settings_beforepost | Hook in admin center on 'module settings' pag
 admin_module_settings_afterpost | Hook in admin center on 'module settings' page, after form has been sent. Can be used to process content of form elements added with admin_module_settings_beforepost. Data returned to this hook will be shown as an error. Module settings can be saved with the module_save_settings() function. | 4.7
 admin_settings_before | Hook in admin center, on 'general settings' page, just before the HTML form. | 4.7
 admin_theme_before | Hook in admin center, on 'choose theme' page, just before the HTML form. | 4.7
-const_page_dir | Filter hook. Allows to change PAGE_DIR [[dev:constants|constant]]. | 4.7
-const_home_page | Filter hook. Allows to change HOME_PAGE [[dev:constants|constant]]. | 4.7
-page_url_prefix | Filter hook. Allows to change PAGE_URL_PREFIX [[dev:constants|constant]]. | 4.7
+const_page_dir | Filter hook. Allows to change [[PAGE_DIR|List-of-constants]]. | 4.7
+const_home_page | Filter hook. Allows to change [[HOME_PAGE|List-of-constants]]. | 4.7
+page_url_prefix | Filter hook. Allows to change [[PAGE_URL_PREFIX|List-of-constants]]. | 4.7
 site_index | Hook in index.php, before page generation starts. | 4.7
 site_theme | Filter hook. Allows to change the theme. | 4.7
 site_theme_file | Filter hook. Allows to change the theme file (php file inside theme dir). | 4.7
