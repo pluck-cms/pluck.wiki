@@ -1,6 +1,6 @@
 **This page will guide you through the process of making your own pluck-theme. You have to know your way around (X)HTML, and CSS. Knowledge of PHP is not required.**
 
-======Directory structure======
+### Directory structure
 Each theme has its own directory in _data/themes_. Your can make your theme in //data/themes/blue//, for example.
 
 There are at least 3 files needed in a theme-directory:
@@ -14,7 +14,7 @@ We'll go through these files one by one.
 The following file is optional:
   * **style-rtl.css** - the CSS-layout file of your theme, for RTL (right-to-left) languages, such as Hebrew. If you want your theme to support these languages, you can include this file. If this file is not included with your theme, pluck will try to convert your style.css itself.
 
-=====style.css=====
+### style.css
 This isn't very difficult: every theme needs a CSS-file. It's important that the name of the file is //style.css//, because the file will be included in the (X)HTML-code automatically. It's not necessary to include the file yourself.
 
 Pluck uses a few style-objects to theme some objects. You can use the following objects in your css-file if you wish to enhance your theme further:
@@ -31,14 +31,12 @@ Pluck uses a few style-objects to theme some objects. You can use the following 
   * **.blog_reaction_message**: for the p-element containing the message of a reaction on a blog post
   * **#contactform**: for the form-element of the contactform module
 
-=====theme.php=====
+### theme.php
 This is the most important part. Here, you will specify the (X)HTML-code for your theme.
 
 In this file, you can just put plain (X)HTML, no problem. However, you'll have to add some PHP-functions to include page-content, page-title and so on. Let's look at the PHP-functions we need to include.
 
-====PHP-functions====
-
-===theme_meta()===
+**theme_meta()**
 <code php>
 <?php theme_meta(); ?>
 </code>
@@ -54,21 +52,21 @@ Pluck also provides you with the option to automatically include a CSS Reset fil
 <?php theme_meta(true); ?>
 </code>
 
-===theme_sitetitle()===
+**theme_sitetitle()**
 <code php>
 <?php theme_sitetitle(); ?>
 </code>
 
 You can put this anywhere in your theme. It displays the title of the website.
 
-===theme_pagetitle()===
+**theme_pagetitle()**
 <code php>
 <?php theme_pagetitle(); ?>
 </code>
 
 You can put this anywhere in your theme. It displays the title of the currently viewed page.
 
-===theme_menu()===
+**theme_menu()**
 <code php>
 <?php theme_menu($block, $inline, $active_id = null, $level = 0, $only_subpages = false); ?>
 </code>
@@ -95,14 +93,14 @@ The following HTML-code could be generated:
 </ul>
 </code>
 
-===theme_content()===
+**theme_content()**
 <code php>
 <?php theme_content(); ?>
 </code>
 
 You can put this anywhere in your theme. It displays the content of the currently viewed page.
 
-===theme_area()===
+**theme_area()**
 <code php>
 <?php theme_area('nameofarea'); ?>
 </code>
@@ -115,7 +113,7 @@ For example, if you have a //sidebar// in your theme, it's possible that some us
 </code>
 You see, that you can change //nameofarea// in a short name that describes the place best.
 
-====Example====
+### Example
 Take a look at the example below if you don't fully understand the module-part yet. It will be more clear then. We will take a look at an existing theme, and we'll show how we port it to a pluck theme.
 
 This is the (X)HTML-code we have to port:
@@ -182,7 +180,7 @@ This is the resulting code:
 </html>
 </code>
 
-=====info.php=====
+### info.php
 In this php-file you specify some important information about your theme. The following two variables need to be included:
   * **$themedir** - the name of the directory in which your theme is situated, for example //blue//
   * **$themename** - the name of your theme, this can include capital letters and spaces, for example //Nice Blue Theme//
