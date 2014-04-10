@@ -42,7 +42,7 @@ In this file, you can just put plain (X)HTML, no problem. However, you'll have t
 <?php theme_meta(); ?>
 </code>
 
-This one, you can just put between your <head>-tags. It will input the following things:
+This one, you can just put between your html head-tags. It will input the following things:
   * **Title-tag** (so, you don't need to do that yourself)
   * Link to your **CSS-file** (you don't need to do that yourself either)
   * **Meta-tag** information that the user wants to include in his website
@@ -54,6 +54,7 @@ Pluck also provides you with the option to automatically include a CSS Reset fil
 </code>
 
 **theme_sitetitle()**
+
 <code php>
 <?php theme_sitetitle(); ?>
 </code>
@@ -61,6 +62,7 @@ Pluck also provides you with the option to automatically include a CSS Reset fil
 You can put this anywhere in your theme. It displays the title of the website.
 
 **theme_pagetitle()**
+
 <code php>
 <?php theme_pagetitle(); ?>
 </code>
@@ -68,6 +70,7 @@ You can put this anywhere in your theme. It displays the title of the website.
 You can put this anywhere in your theme. It displays the title of the currently viewed page.
 
 **theme_menu()**
+
 <code php>
 <?php theme_menu($block, $inline, $active_id = null, $level = 0, $only_subpages = false); ?>
 </code>
@@ -95,6 +98,7 @@ The following HTML-code could be generated:
 </code>
 
 **theme_content()**
+
 <code php>
 <?php theme_content(); ?>
 </code>
@@ -102,6 +106,7 @@ The following HTML-code could be generated:
 You can put this anywhere in your theme. It displays the content of the currently viewed page.
 
 **theme_area()**
+
 <code php>
 <?php theme_area('nameofarea'); ?>
 </code>
@@ -148,7 +153,7 @@ This is the (X)HTML-code we have to port:
 </html>
 </code>
 
-Now, we'll port the code by stripping the tags from the //head//, and add the **theme_head();** function there. We also change the site title, page title and page content with functions. Then, we add the **theme_menu();** function, using the code of the menu-items. Then we see a nice place for modules: the //sidebar//. So there we put a **theme_area();**. We also put a module-space with the name //main// just after the content, and one in the //footer// with the name **footer**.
+Now, we'll port the code by stripping the tags from the _head_, and add the **theme_head();** function there. We also change the site title, page title and page content with functions. Then, we add the **theme_menu();** function, using the code of the menu-items. Then we see a nice place for modules: the _sidebar_. So there we put a **theme_area();**. We also put a module-space with the name _main_ just after the content, and one in the _footer_ with the name **footer**.
 
 This is the resulting code:
 <code>
@@ -183,9 +188,9 @@ This is the resulting code:
 
 ### info.php
 In this php-file you specify some important information about your theme. The following two variables need to be included:
-  * **$themedir** - the name of the directory in which your theme is situated, for example //blue//
-  * **$themename** - the name of your theme, this can include capital letters and spaces, for example //Nice Blue Theme//
-  * **$module_space[]** - PHP-array to define where modules can be added to the website. All the //theme_area()// functions you used in //theme.php//, you'll have to put here too. So if we use the above example, the code should be:
+  * **$themedir** - the name of the directory in which your theme is situated, for example _blue_
+  * **$themename** - the name of your theme, this can include capital letters and spaces, for example _Nice Blue Theme_
+  * **$module_space[]** - PHP-array to define where modules can be added to the website. All the _theme_area()_ functions you used in _theme.php_, you'll have to put here too. So if we use the above example, the code should be:
 
 <code php>
 <?php
