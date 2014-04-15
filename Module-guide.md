@@ -1,5 +1,3 @@
-[TOC]
-
 **Hooks are a dynamic way of manipulating with almost all aspects of pluck. The system is based on functions, and is very flexible. Do you want to add an extra menu in the admin panel? You are now able to do that. This document will show the idea behind hooks, and how to use them to develop your own modules.**
 
 _The current system of hooks has been introduced in pluck 4.7. This means old 4.6.x modules will not work with the pluck 4.7 series._
