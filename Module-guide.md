@@ -58,11 +58,11 @@ Once we have created this new file, let's start by providing pluck with a list o
 function PREFIX_pages_admin() {
 	$module_page_admin[] = array(
 		'func'  => 'test',
-		'title' => 'Main page of module'
+		'title' => 'Main admin page of module'
 	);
 	$module_page_admin[] = array(
 		'func'  => 'somepage',
-		'title' => 'Title of some other page'
+		'title' => 'Title of some other admin page'
 	);
 	return $module_page_admin;
 }
@@ -89,21 +89,21 @@ So in the case of our module, the complete code of **data/modules/test/test.admi
 function test_pages_admin() {
 	$module_page_admin[] = array(
 		'func'  => 'test',
-		'title' => 'Main page of module'
+		'title' => 'Main admin page of module'
 	);
 	$module_page_admin[] = array(
 		'func'  => 'somepage',
-		'title' => 'Title of some other page'
+		'title' => 'Title of some other admin page'
 	);
 	return $module_page_admin;
 }
 
 function test_page_admin_test() {
-	echo 'Hello there! This is the main page of my module.';
+	echo 'Hello there! This is the test page of my module.';
 }
 
 function test_page_admin_test() {
-	echo 'Hi! This is some other (single word) page in my module.';
+	echo 'Hi! This is some other admin page in my module.';
 }
 ```
 
@@ -134,11 +134,11 @@ function test_pages_site() {
 }
 
 function test_page_site_firstpage() {
-	echo 'Hello there! This is the first page of my module.';
+	echo 'Hello there! This is the first site page of my module.';
 }
 
 function test_page_site_secondpage() {
-	echo 'Hi! This is the second page of my module.';
+	echo 'Hi! This is the second site page of my module.';
 }
 ```
 
@@ -207,11 +207,11 @@ Once we have created this new file, let's start by providing pluck with a list o
 function PREFIX_pages_admin() {
 	$module_page_admin[] = array(
 		'func'  => 'test',
-		'title' => 'Main page of module'
+		'title' => 'Main admin page of module'
 	);
 	$module_page_admin[] = array(
 		'func'  => 'somepage',
-		'title' => 'Title of some other page'
+		'title' => 'Title of some other admin page'
 	);
 	return $module_page_admin;
 }
@@ -238,21 +238,21 @@ So in the case of our module, the complete code of **data/modules/test/test.admi
 function test_pages_admin() {
 	$module_page_admin[] = array(
 		'func'  => 'test',
-		'title' => 'Main page of module'
+		'title' => 'Main admin page of module'
 	);
 	$module_page_admin[] = array(
 		'func'  => 'somepage',
-		'title' => 'Title of some other page'
+		'title' => 'Title of some other admin page'
 	);
 	return $module_page_admin;
 }
 
 function test_page_admin_test() {
-	echo 'Hello there! This is the main page of my module.';
+	echo 'Hello there! This is the test admin page of my module.';
 }
 
 function test_page_admin_somepage() {
-	echo 'Hi! This is some other page in my module.';
+	echo 'Hi! This is some other admin page in my module.';
 }
 ```
 
