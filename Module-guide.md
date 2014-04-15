@@ -61,7 +61,7 @@ function PREFIX_pages_admin() {
 		'title' => 'Main page of module'
 	);
 	$module_page_admin[] = array(
-		'func'  => 'some-other-page',
+		'func'  => 'somepage',
 		'title' => 'Title of some other page'
 	);
 	return $module_page_admin;
@@ -92,7 +92,7 @@ function test_pages_admin() {
 		'title' => 'Main page of module'
 	);
 	$module_page_admin[] = array(
-		'func'  => 'some-other-page',
+		'func'  => 'somepage',
 		'title' => 'Title of some other page'
 	);
 	return $module_page_admin;
@@ -123,11 +123,11 @@ Ok, that was not so hard. Now we are going to add some pages to the website. Thi
 ```
 function test_pages_site() {
 	$module_page_site[] = array(
-		'func'  => 'first-page',
+		'func'  => 'firstpage',
 		'title' => 'First page'
 	);
 	$module_page_site[] = array(
-		'func'  => 'second-page',
+		'func'  => 'secondpage',
 		'title' => 'Second page'
 	);
 	return $module_page_site;
@@ -142,12 +142,12 @@ function test_page_site_secondpage() {
 }
 ```
 
-In the website area, module pages can only be displayed with a site page specified. Not just any site page will work, but only site pages in which the module has been included by the user. Now we can access the module pages on the website with the URLs **index.php?file=some-page&module=test&page=first-page** and **index.php?file=some-page&module=test&page=second-page**.
+In the website area, module pages can only be displayed with a site page specified. Not just any site page will work, but only site pages in which the module has been included by the user. Now we can access the module pages on the website with the URLs **index.php?file=some-page&module=test&page=firstpage** and **index.php?file=some-page&module=test&page=secondpage**.
 
 #### Paramaters passed to PREFIX_theme_main()
 In some cases, parameters will be passed to the **PREFIX_theme_main()** function. This concerns the following two parameters (also in this specific order):
 
-  - **theme area** - the theme area in which the module has been included. Thi**Hooks are a dynamic way of manipulating with almost all aspects of pluck. The system is based on functions, and is very flexible. Do you want to add an extra menu in the admin panel? You are now able to do that. This document will show the idea behind hooks, and how to use them to develop your own modules.**
+  - **theme area** - the theme area in which the module has been included. The**Hooks are a dynamic way of manipulating with almost all aspects of pluck. The system is based on functions, and is very flexible. Do you want to add an extra menu in the admin panel? You are now able to do that. This document will show the idea behind hooks, and how to use them to develop your own modules.**
 
 _The current system of hooks has been introduced in pluck 4.7. This means old 4.6.x modules will not work with the pluck 4.7 series._
 
@@ -210,7 +210,7 @@ function PREFIX_pages_admin() {
 		'title' => 'Main page of module'
 	);
 	$module_page_admin[] = array(
-		'func'  => 'some-other-page',
+		'func'  => 'somepage',
 		'title' => 'Title of some other page'
 	);
 	return $module_page_admin;
@@ -241,7 +241,7 @@ function test_pages_admin() {
 		'title' => 'Main page of module'
 	);
 	$module_page_admin[] = array(
-		'func'  => 'some-other-page',
+		'func'  => 'somepage',
 		'title' => 'Title of some other page'
 	);
 	return $module_page_admin;
@@ -251,7 +251,7 @@ function test_page_admin_test() {
 	echo 'Hello there! This is the main page of my module.';
 }
 
-function test_page_admin_someotherpage() {
+function test_page_admin_somepage() {
 	echo 'Hi! This is some other page in my module.';
 }
 ```
@@ -357,7 +357,7 @@ function test_site_theme($page_theme) {
 }
 ```
 
-Also good to know, is that the variable we choose between the parantheses (_$page_theme_, in our case) contains the current setting of the parameter we can change. We can use this in our code. See this (not very useful) example:
+Also good to know, is that the variable we choose between the parentheses (_$page_theme_, in our case) contains the current setting of the parameter we can change. We can use this in our code. See this (not very useful) example:
 
 ```
 function test_site_theme($page_theme) {
