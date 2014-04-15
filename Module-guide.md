@@ -102,8 +102,8 @@ function test_page_admin_test() {
 	echo 'Hello there! This is the main page of my module.';
 }
 
-function test_page_admin_some-other-page() {
-	echo 'Hi! This is some other page in my module.';
+function test_page_admin_test() {
+	echo 'Hi! This is some other (single word) page in my module.';
 }
 ```
 
@@ -133,11 +133,11 @@ function test_pages_site() {
 	return $module_page_site;
 }
 
-function test_page_site_first-page() {
+function test_page_site_firstpage() {
 	echo 'Hello there! This is the first page of my module.';
 }
 
-function test_page_site_second-page() {
+function test_page_site_secondpage() {
 	echo 'Hi! This is the second page of my module.';
 }
 ```
@@ -251,7 +251,7 @@ function test_page_admin_test() {
 	echo 'Hello there! This is the main page of my module.';
 }
 
-function test_page_admin_some-other-page() {
+function test_page_admin_someotherpage() {
 	echo 'Hi! This is some other page in my module.';
 }
 ```
@@ -272,21 +272,21 @@ Ok, that was not so hard. Now we are going to add some pages to the website. Thi
 ```
 function test_pages_site() {
 	$module_page_site[] = array(
-		'func'  => 'first-page',
+		'func'  => 'firstpage',
 		'title' => 'First page'
 	);
 	$module_page_site[] = array(
-		'func'  => 'second-page',
+		'func'  => 'secondpage',
 		'title' => 'Second page'
 	);
 	return $module_page_site;
 }
 
-function test_page_site_first-page() {
+function test_page_site_firstpage() {
 	echo 'Hello there! This is the first page of my module.';
 }
 
-function test_page_site_second-page() {
+function test_page_site_secondpage() {
 	echo 'Hi! This is the second page of my module.';
 }
 ```
