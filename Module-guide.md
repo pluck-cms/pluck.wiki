@@ -144,13 +144,7 @@ function test_page_site_secondpage() {
 
 In the website area, module pages can only be displayed with a site page specified. Not just any site page will work, but only site pages in which the module has been included by the user. Now we can access the module pages on the website with the URLs **index.php?file=some-page&module=test&page=firstpage** and **index.php?file=some-page&module=test&page=secondpage**.
 
-#### Paramaters passed to PREFIX_theme_main()
-In some cases, parameters will be passed to the **PREFIX_theme_main()** function. This concerns the following two parameters (also in this specific order):
-
-  - **theme area** - the theme area in which the module has been included. The**Hooks are a dynamic way of manipulating with almost all aspects of pluck. The system is based on functions, and is very flexible. Do you want to add an extra menu in the admin panel? You are now able to do that. This document will show the idea behind hooks, and how to use them to develop your own modules.**
-
-
-#### Paramaters passed to PREFIX_theme_main()
+#### Parameters passed to PREFIX_theme_main()
 In some cases, parameters will be passed to the **PREFIX_theme_main()** function. This concerns the following two parameters (also in this specific order):
 
   - **theme area** - the theme area in which the module has been included. This parameter is only set when the module has been included site-wide in a specific theme area (these theme areas are set in the theme, see the [[theming guide]] for more info). If the module is included in a page, this parameter is set to _null_.
