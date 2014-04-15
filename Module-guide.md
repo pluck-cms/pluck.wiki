@@ -43,7 +43,7 @@ This tutorial will show how to add some CSS in the admin panel, so the font colo
 There is a hook called **admin_header_main** between ```<head>``` and ```</head>```. Sounds like the perfect place to inject some CSS.
 Add the following code to your PHP file:
 ```
-function PREFIX_admin_header_main() {
+function PREFIX_admin_head_main() {
 	echo '<style type="text/css">body {color: pink;}</style>';
 }
 ```
