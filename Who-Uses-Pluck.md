@@ -3,9 +3,9 @@
 ### Small Business
 
  - http://tehuafarm.com - Te Hua Farm - Goats, Goats and more Goats
- - http://www.sutherlandantiques.com
- - http://www.shaolinkempoarts.com
- - http://www.succession.co.nz
+ - http://www.sutherlandantiques.com - Cloverdale Antiques & Mall
+ - http://www.shaolinkempoarts.com - Carmel Valley Karate - the premier Martial Arts center in the Carmel Valley area!
+ - http://www.succession.co.nz  - Succession - Balancing Land, Livestock Livelihoods and lifestyle
  - http://www.soloinc.com 
  - http://www.simmtec-systems.co.uk
  - http://www.cleaningconcerns.com 
