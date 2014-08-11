@@ -6,9 +6,9 @@
  - http://www.sutherlandantiques.com - Cloverdale Antiques & Mall
  - http://www.shaolinkempoarts.com - Carmel Valley Karate - the premier Martial Arts center in the Carmel Valley area!
  - http://www.succession.co.nz  - Succession - Balancing Land, Livestock Livelihoods and lifestyle
- - http://www.soloinc.com 
- - http://www.simmtec-systems.co.uk
- - http://www.cleaningconcerns.com 
+ - http://www.soloinc.com - Solo Services-Website hosting, website design, domain registration, domain transfers, logo design, business card design, brochures, direct mail, Money Mailer, E-commerce, Pluck-cms hosting, template designs
+ - http://www.simmtec-systems.co.uk - Computer Services
+ - http://www.cleaningconcerns.com - Cleaning Concerns - Duct Cleaning Specialists in Devon
  - http://www.cfcaseyguitars.com - CF Casey Guitars - Hear the sound that quality makes
  - http://www.sg-infinity.com - Hodowla Zielone Chrusty dog breeders
  - http://www.kateferris.ca - Singer/songwriter/storyteller Kate Ferris and Ferris Fare Music!
