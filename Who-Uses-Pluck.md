@@ -9,11 +9,11 @@
  - http://www.soloinc.com 
  - http://www.simmtec-systems.co.uk
  - http://www.cleaningconcerns.com 
- - http://www.cfcaseyguitars.com  
+ - http://www.cfcaseyguitars.com
 CF Casey Guitars - Hear the sound that quality makes
- - http://www.sg-infinity.com 
+ - http://www.sg-infinity.com
 Hodowla Zielone Chrusty dog breeders
- - http://www.kateferris.ca 
+ - http://www.kateferris.ca
 Canadian singer/songwriter/storyteller Kate Ferris and Ferris Fare Music!
 
 ### Misc
