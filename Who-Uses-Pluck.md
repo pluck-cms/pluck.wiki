@@ -8,10 +8,14 @@
  - http://www.succession.co.nz
  - http://www.soloinc.com 
  - http://www.simmtec-systems.co.uk
- - http://www.cleaningconcerns.com -Cleaning Concerns - Duct Cleaning Specialists in Devon
- - http://www.cfcaseyguitars.com  - CF Casey Guitars - Hear the sound that quality makes
- - http://www.sg-infinity.com - Hodowla Zielone Chrusty dog breeders
- - http://www.kateferris.ca -  Canadian singer/songwriter/storyteller Kate Ferris and Ferris Fare Music!
+ - http://www.cleaningconcerns.com 
+   Cleaning Concerns - Duct Cleaning Specialists in Devon
+ - http://www.cfcaseyguitars.com  
+   CF Casey Guitars - Hear the sound that quality makes
+ - http://www.sg-infinity.com 
+   Hodowla Zielone Chrusty dog breeders
+ - http://www.kateferris.ca 
+   Canadian singer/songwriter/storyteller Kate Ferris and Ferris Fare Music!
 
 ### Misc
 
