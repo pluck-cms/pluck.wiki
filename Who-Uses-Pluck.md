@@ -1,6 +1,4 @@
-# "Powered by Pluck" Installations
-
-## List of Active Pluck Installations
+## "Powered by Pluck" Installations
 
 ### Small Business
 
