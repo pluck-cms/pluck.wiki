@@ -14,17 +14,29 @@
  - http://www.kateferris.ca - Singer/songwriter/storyteller Kate Ferris and Ferris Fare Music!
  - http://kaywensleyyoga.co.uk - Kay Wensley Yoga
  - http://www.comphub.net - Computer Services
+ - http://www.pattersontours.com - Patterson Tours Motorcycle adventure riding vacations
+ - http://www.marriott.cc - Alison Marriott - Speech Pathologist
+ - http://www.onemalaysiaguesthouse.com - guesthouse rental
+ - http://www.waltraaf.com - Street Theater and costumes 
+ - http://www.street-theater.com
 
 ### Misc
  - http://www.softaculous.com/demos/Pluck - demo
  - http://grwebguy.net - tech blog
  - http://www.pluck.424.pl 
  - http://ephyslab.uvigo.es/juan/en - research
+ - http://wormies.com
+ - http://www.lrms.com.ph/pluck/ Missiology course website
+ - http://www-app2.gfz-potsdam.de/hysoma/ software website
+ - http://azdatamachine.com - demo site
+ - http://bpsa.btc.qld.edu.au  - alumi site
 
 ### Non Profit Sites
  - http://pluck-cms.org - project website
  - http://www.alfarero.org - non profit website
  - http://www.cwciadelaide.net - non profit website
+ - http://dlej.net/hbclr - Hope Baptist Church
+ - http://www.littlemoreplaygroup.co.uk = Playgroup
 
 ### Personal Websites 
  - http://weibel.ucsd.edu - personal website
@@ -39,6 +51,7 @@
  - http://lctes2011.elis.ugent.be event website
  - http://en.hydro-dynamic.at - event website
  - http://www.unleyambulance.com - event website
+ - http://cooldown.aida-austria.at/ Nautica Cool Down 2014 
 
 ### Portfolio Websites 
  - http://www.aboutjoyce.com/ - portfolio website
