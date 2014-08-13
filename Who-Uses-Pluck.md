@@ -19,6 +19,11 @@
  - http://www.onemalaysiaguesthouse.com - guesthouse rental
  - http://www.waltraaf.com - Street Theater and costumes 
  - http://www.street-theater.com
+ - http://africansafariimports.com -African Safari Imports
+ - http://www.madaboutfans.com - Antique fans
+ - http://www.mobileservices.hu Mobile Beauty
+ - http://www.santecrea.com/en Santécréa Health Sector Marketing
+ - http://www.ulwimo.com Indoor wireless connectivity
 
 ### Misc
  - http://www.softaculous.com/demos/Pluck - demo
@@ -31,6 +36,10 @@
  - http://azdatamachine.com - demo site
  - http://bpsa.btc.qld.edu.au  - alumi site
  - http://revhammer.com/events
+ - http://www.pluck.at/
+ - http://pluckzilla.com
+ - http://www.shearwater.nl Seabird Osteology
+
 
 ### Non Profit Sites
  - http://pluck-cms.org - project website
@@ -39,6 +48,10 @@
  - http://dlej.net/hbclr - Hope Baptist Church
  - http://www.littlemoreplaygroup.co.uk = Playgroup
  - http://bedworthchildrenscentre.co.uk Rainbow children's centre
+ - http://www.tacufrc.ie  Tacu family resource center
+ - http://www.meadowridgesingers.com
+ - http://www.elwoodbiblebaptistchurch.com - Elwood Baptist Church
+ - http://scoop.soc.srcf.net Cambridge Students Food Coop
 
 ### Personal Websites 
  - http://weibel.ucsd.edu - personal website
@@ -54,6 +67,7 @@
  - http://en.hydro-dynamic.at - event website
  - http://www.unleyambulance.com - event website
  - http://cooldown.aida-austria.at/ Nautica Cool Down 2014 
+ - http://nlhs59.com/pluck Class reunion website
 
 ### Portfolio Websites 
  - http://www.aboutjoyce.com/ - portfolio website
