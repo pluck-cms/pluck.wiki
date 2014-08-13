@@ -16,26 +16,34 @@
  - http://www.comphub.net - Computer Services
 
 ### Misc
-
- - http://pluck-cms.org - project website
  - http://www.softaculous.com/demos/Pluck - demo
- - http://billcreswell.com - personal home page
  - http://grwebguy.net - tech blog
  - http://www.pluck.424.pl 
- - http://www.cwciadelaide.net - non profit website
  - http://ephyslab.uvigo.es/juan/en - research
+
+### Non Profit Sites
+ - http://pluck-cms.org - project website
  - http://www.alfarero.org - non profit website
+ - http://www.cwciadelaide.net - non profit website
+
+### Personal Websites 
  - http://weibel.ucsd.edu - personal website
+ - http://www.csspace.net - personal website 
+ - http://billcreswell.com - personal home page
+
+### Hobby Websites
+ - http://toilet.syscall.ru - hobby website 
+ - http://leaf.lacumpa.biz Leaf FanSubs hobby site
+
+### Event Websites
+ - http://lctes2011.elis.ugent.be event website
  - http://en.hydro-dynamic.at - event website
  - http://www.unleyambulance.com - event website
- - http://toilet.syscall.ru - hobby website 
- - http://lctes2011.elis.ugent.be event website
+
+### Portfolio Websites 
  - http://www.aboutjoyce.com/ - portfolio website
  - http://b-linsey-bloom.co.uk/ - portfolio website
-
-
-
+ 
 ## Barely Existing Sites
-
  - http://margis.info  - no content
  - http://digitronhub.com
