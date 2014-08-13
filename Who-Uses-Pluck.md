@@ -24,6 +24,7 @@
  - http://www.mobileservices.hu Mobile Beauty
  - http://www.santecrea.com/en Santécréa Health Sector Marketing
  - http://www.ulwimo.com Indoor wireless connectivity
+ - http://mcp.co.uk/ MCP systems consultants
 
 ### Misc
  - http://www.softaculous.com/demos/Pluck - demo
@@ -53,6 +54,9 @@
  - http://www.meadowridgesingers.com
  - http://www.elwoodbiblebaptistchurch.com - Elwood Baptist Church
  - http://scoop.soc.srcf.net Cambridge Students Food Coop
+ - https://bristol.book-club.org.uk/ Bristol book club
+ - http://portsmouth.book-club.org.uk/ Portsmouth book club
+ - http://exeter.book-club.org.uk/ Exeter book club
 
 ### Personal Websites 
  - http://weibel.ucsd.edu - personal website
@@ -69,6 +73,7 @@
  - http://www.unleyambulance.com - event website
  - http://cooldown.aida-austria.at/ Nautica Cool Down 2014 
  - http://nlhs59.com/pluck Class reunion website
+ - http://reaction-networks.net/crnt-portsmouth-2014/ Portsmouth University maths conference
 
 ### Portfolio Websites 
  - http://www.aboutjoyce.com/ - portfolio website
