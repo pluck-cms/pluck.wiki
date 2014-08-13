@@ -12,6 +12,8 @@
  - http://www.cfcaseyguitars.com - CF Casey Guitars - Hear the sound that quality makes
  - http://www.sg-infinity.com - Hodowla Zielone Chrusty dog breeders
  - http://www.kateferris.ca - Singer/songwriter/storyteller Kate Ferris and Ferris Fare Music!
+ - http://kaywensleyyoga.co.uk - Kay Wensley Yoga
+ - http://www.comphub.net - Computer Services
 
 ### Misc
 
@@ -29,6 +31,9 @@
  - http://toilet.syscall.ru - hobby website 
  - http://lctes2011.elis.ugent.be event website
  - http://www.aboutjoyce.com/ - portfolio website
+ - http://b-linsey-bloom.co.uk/ - portfolio website
+
+
 
 ## Barely Existing Sites
 
