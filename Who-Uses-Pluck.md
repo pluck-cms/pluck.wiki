@@ -37,6 +37,7 @@
  - http://www.cwciadelaide.net - non profit website
  - http://dlej.net/hbclr - Hope Baptist Church
  - http://www.littlemoreplaygroup.co.uk = Playgroup
+ - http://bedworthchildrenscentre.co.uk Rainbow children's centre
 
 ### Personal Websites 
  - http://weibel.ucsd.edu - personal website
