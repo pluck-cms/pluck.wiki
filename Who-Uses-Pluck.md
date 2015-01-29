@@ -2,6 +2,7 @@
 
 ### Small Business
 
+ - http://www.mikespc.com.au - Mobile Computer Services and Sales, Northern Brisbane region
  - http://tehuafarm.com - Te Hua Farm - Goats, Goats and more Goats
  - http://www.sutherlandantiques.com - Cloverdale Antiques & Mall
  - http://www.shaolinkempoarts.com - Carmel Valley Karate - the premier Martial Arts center in the Carmel Valley area!
