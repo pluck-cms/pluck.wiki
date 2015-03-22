@@ -29,7 +29,6 @@
 
 ### Misc
  - http://www.softaculous.com/demos/Pluck - demo
- - http://grwebguy.net - tech blog
  - http://www.pluck.424.pl 
  - http://ephyslab.uvigo.es/juan/en - research
  - http://wormies.com
