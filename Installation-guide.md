@@ -1,7 +1,9 @@
 **This page will help you setup pluck in no time. This page currently is suitable for the 4.7.x series of pluck, however it may work for older releases too.**
 
 ###Softaculous
-If your webhost has [[Softaculous|http://www.softaculous.com/software/cms/Pluck]], use it! It's the most simple install for pluck there is. See example install instrutions [[here|http://kb.site5.com/control/cpanel/cp-software/cpanel-how-to-install-pluck/]].
+If your webhost has [[Softaculous|http://www.softaculous.com/software/cms/Pluck]], use it! It's the most simple install for pluck there is. Softaculous is included with most webhosts that use CPanel and DirectAdmin. In case of uncertainty, refer to your webhost for more information.
+
+If you don't have the option to install using Softaculous, follow the steps as described below.
 
 ### Download pluck
 First, you have to download pluck. Please take a look at the [[download page|https://github.com/pluck-cms/pluck/releases]] here on GitHub for the latest version. Just download the **Source code** package (zip or tar.gz, to your liking).
