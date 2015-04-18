@@ -25,3 +25,4 @@ Here are some ideas for upcoming versions.
 - Module List
 - Theme List
 - Apply SEO Module
+- Share options on news 
