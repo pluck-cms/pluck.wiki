@@ -24,3 +24,4 @@ Here are some ideas for upcoming versions.
 - Add latest posts plugin or twitter plugin
 - Module List
 - Theme List
+- Apply SEO Module
