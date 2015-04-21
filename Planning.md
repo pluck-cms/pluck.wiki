@@ -24,6 +24,6 @@ Here are some ideas for upcoming versions.
 - Add latest posts plugin or twitter plugin
 - Module List
 - Theme List
-- <strike>Apply SEO Module</strike>
+- Apply SEO Module
 - <strike>Mobile Friendly</strike>
 - Share options on news 
