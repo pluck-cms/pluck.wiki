@@ -21,7 +21,7 @@ Here are some ideas for upcoming versions.
 - TinyMCE v4 instead of v3 (its smaller  1,659 kb instead of 3,120 kb)
 
 ## Pluck Website 
-- Add latest posts plugin or twitter plugin
+- <strike>Add latest posts plugin or twitter plugin<strike>
 - Module List
 - Theme List
 - Apply SEO Module
