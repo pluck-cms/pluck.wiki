@@ -8,6 +8,28 @@
 
 ## 4.7
 
+
+## pluck 4.6.4
+
+released Oktober 3, 2010
+Replace ereg() and split() functions with PHP 5.3 compatible alternatives.
+Fix security issue (http://www.htbridge.ch/advisory/xss_vulnerability_in_pluck.html)
+Prevent Cross-site Request Forgery.
+Added support for security token. Fixes bug #406129
+Check email address validity during installation.
+
+## pluck 4.6.3
+
+released June 4, 2009
+[security] fix security vulnerability (more information)
+improve module_is_compatible() function, to allow point-releases if a major release has been specified
+
+## pluck 4.6.2
+
+released March 27, 2009
+[security] fix security exploit (more information)
+[bug] fix problem with line breaks in album images descriptions (more information)
+
 ## pluck 4.6.1
 release november 19 2008
 [bug] fix charset problems in page names and albums
