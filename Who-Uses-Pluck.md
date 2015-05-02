@@ -2,6 +2,7 @@
 
 ### Small Business
 
+ - http://hebammenpraxis-wunder-voll.de - Midwifery in Wittenburg
  - http://www.mikespc.com.au - Mobile Computer Services and Sales, Northern Brisbane region
  - http://tehuafarm.com - Te Hua Farm - Goats, Goats and more Goats
  - http://www.sutherlandantiques.com - Cloverdale Antiques & Mall
