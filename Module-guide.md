@@ -224,3 +224,6 @@ For a full overview of filter hooks, see the [[list of hooks]]. You will also fi
 ### Resources
   * [[List of hooks]]
   * [[List of constants]]
+
+### See Also
+   A demo of a simple module https://github.com/pluck-cms/simple
