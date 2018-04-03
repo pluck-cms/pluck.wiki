@@ -26,10 +26,11 @@ Note though, that the GPL clearly states that copyright notices may not be remov
 **Changing the Password**
 There is way to reset a lost password. But you can modify it via ftp!
 
-To do so, edit data\settings\pass.php
-
-This lines change the password to "123456":
+To do so, edit the value for ww in data\settings\pass.php
 ```php
 <?php
 $ww = 'ba3253876aed6bc22d4a6ff53d8406c6ad864195ed144ab5c87621b6c233b548baeae6956df346ec8c17f5ea10f35ee3cbc514797ed7ddd3145464e2a0bab413';
 ```
+This lines change the password to "123456".
+
+Then login, click 'options' and change the password
