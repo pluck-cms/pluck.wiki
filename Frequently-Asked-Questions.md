@@ -6,17 +6,11 @@ Pluck uses the CURL-library from PHP to check for updates from the pluck server.
 
 **Ok. What can I do about it?**
 
-Well, you can ask the administrator of your server to install the CURL-library on your server. The other thing you could do is check for updates manually by checking the main website. Or subscribe to the [[mailing list|http://www.pluck-cms.org/cgi-bin/dada/mail.cgi/list/announce]] to stay up-to-date.
-
-**When I manually insert some (X)HTML-elements in a page, they are not saved. Why's that?**
-
-**A:** This is because of TinyMCE, the word processor-like editor that pluck uses to edit pages. TinyMCE works by default with the **Default Ruleset**, which deletes some (not much used) items out of the code (like javascripts and iframes). You can solve most of the problems by using the **XHTML Compatibility Mode**. In pluck 4.5 or newer, you can enable it in _options => general settings_.
-
+Well, you can ask the administrator of your server to install the CURL-library on your server. The other thing you could do is check for updates manually by checking the [Releases page](https://github.com/pluck-cms/pluck/releases). 
 
 **I'm using Hebrew language, but my website shows up weird. What's going on?**
 
 **A:** Pluck uses a little script to convert all normal themes to rtl (right-to-left) themes. This script is very clever and will convert 99% of the themes successfully. However, sometimes themes are just not build for rtl-support, and despite the successful conversion, they will not show up the way they should.  If you think you can fix the error yourself, you can take a look in the themedirectory (data/themes/*themename*), where you can find the rtl CSS-file (it's named _style-rtl.css_).
-
 
 **My site contains a link: "powered by pluck". How can I buy a license to remove this link?**
 
