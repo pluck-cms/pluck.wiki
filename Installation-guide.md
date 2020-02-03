@@ -1,6 +1,6 @@
 **This page will help you setup pluck in no time. This page currently is suitable for the 4.7.x series of pluck, however it may work for older releases too.**
 
-###Softaculous
+### Softaculous
 If your webhost has [[Softaculous|http://www.softaculous.com/software/cms/Pluck]], use it! It's the most simple install for pluck there is. Softaculous is included with most webhosts that use CPanel and DirectAdmin. In case of uncertainty, refer to your webhost for more information.
 
 If you don't have the option to install using Softaculous, follow the steps as described below.
