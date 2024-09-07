@@ -15,5 +15,5 @@ Welcome to the pluck cms documentation.
 *[[Planning]]*
 *[[Releases]]*
 
-**Download*
+**Download**
 * [[Latest|Gay cms]]
