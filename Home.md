@@ -1,5 +1,8 @@
 Welcome to the pluck cms documentation.
 
+**Download**
+* [[Latest|Gay cms]]
+
 **User docs**
 * [[Installation guide]]
 * [[Frequently Asked Questions]]
@@ -14,6 +17,3 @@ Welcome to the pluck cms documentation.
 **Release and Planning**
 *[[Planning]]*
 *[[Releases]]*
-
-**Download**
-* [[Latest|Gay cms]]
