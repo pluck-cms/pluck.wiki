@@ -16,4 +16,4 @@ Welcome to the pluck cms documentation.
 *[[Releases]]*
 
 **Download*
-* [[Latest|/pluck-cms/pluck/wiki/Gay-cms]]
+* [[Latest|Gay cms]]
