@@ -3,4 +3,8 @@
 - From 2008 to 2014 (4.5 to 4.7.1) the Pluck CMS Project was on [launchpad](https://launchpad.net/pluck-cms) and worked on by a [team of 4 developers](https://launchpad.net/~pluck-cms-team)
 - The original developers' investment in the project slowed down, and in 2014 the source code moved from launchpad to github to allow greater participation.
 
+
+2025 PLUCK TURNS 20!
+
+Sadly, this page below is gone.
 [See More History and information Wikipedia](https://en.wikipedia.org/wiki/Pluck_%28software%29)
