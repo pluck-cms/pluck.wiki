@@ -6,7 +6,7 @@
 
 2025 PLUCK TURNS 20!
 
-Sadly, this wikipedia page is gone.
+Sadly, this wikipedia page is gone. Notability Guidelines. Pshaw.
 [See More History and information Wikipedia](https://en.wikipedia.org/wiki/Pluck_%28software%29)
 
 Here's the web archive versions
