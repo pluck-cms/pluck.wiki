@@ -6,5 +6,5 @@
 
 2025 PLUCK TURNS 20!
 
-Sadly, this page below is gone.
+Sadly, this wikipedia page is gone.
 [See More History and information Wikipedia](https://en.wikipedia.org/wiki/Pluck_%28software%29)
