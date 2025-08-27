@@ -8,3 +8,5 @@
 
 Sadly, this wikipedia page is gone.
 [See More History and information Wikipedia](https://en.wikipedia.org/wiki/Pluck_%28software%29)
+
+Here's the web archive version https://web.archive.org/web/20090614035541/https://en.wikipedia.org/wiki/Pluck_(software)
